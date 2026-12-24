@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#070b1f">
+  <meta name="description" content="Uma mensagem de carinho para você.">
+  <meta property="og:title" content="Feliz aniversário, Déborah">
+  <meta property="og:description" content="Para você, com muito carinho...">
+  <title>Feliz aniversário, Déborah 🎂</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b1f'/%3E%3Cpath d='M32 50s-16-9.7-16-21a9 9 0 0 1 16-5.6A9 9 0 0 1 48 29c0 11.3-16 21-16 21z' fill='%23e6bd77'/%3E%3C/svg%3E">
+  <noscript>
+    <style>
+      body.travado { overflow: auto; height: auto; }
+      .abertura, .trilha, .musica { display: none !important; }
+      .js .revelar { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="travado">
+  <a class="pular" href="#mensagem">Ir para a mensagem</a>
+
+  <canvas id="ceu" aria-hidden="true"></canvas>
+  <div class="trilha" id="barraProgresso" aria-hidden="true"><span class="trilha-luz"></span></div>
+
+  <button class="musica" id="btnMusica" type="button" aria-pressed="false" aria-label="Tocar música">
+    <span class="nota" aria-hidden="true">♪</span>
+    <span class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- ================= ABERTURA ================= -->
+  <div class="abertura" id="abertura">
+    <div class="abertura-conteudo">
+      <p class="abertura-data">29 de dezembro</p>
+      <span class="abertura-feliz">Feliz aniversário,</span>
+      <h1><span class="abertura-nome">Déborah</span></h1>
+      <p class="abertura-idade"><span>✦</span> 33 anos <span>✦</span></p>
+      <p class="abertura-sub">Para você, com muito carinho...</p>
+      <button class="btn-abrir" id="btnAbrir" type="button">Abrir com carinho <span class="coracao" aria-hidden="true">♥</span></button>
+      <p class="abertura-dica">Melhor com o som ligado</p>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- ================= MENSAGEM ================= -->
+    <section class="secao mensagem" id="mensagem" aria-label="Minha mensagem para você">
+      <div class="ornamento revelar" aria-hidden="true"><span>✦</span></div>
+
+      <p class="bloco destaque revelar">
+        <span class="primeira-frase">Feliz aniversário!</span>
+        Que Deus abençoe muito sua vida e que este novo ciclo seja repleto de paz, saúde, alegrias e boas surpresas.
+      </p>
+
+      <p class="bloco revelar">
+        Espero que aproveite muito este presente. Que este devocional conforte seu coração, ajude você a se curar, a se redescobrir e, principalmente, a nunca perder a esperança em si mesma e no mundo. Que, em cada leitura, você encontre um pouquinho mais de paz, força e direção nas palavras de Deus.
+      </p>
+
+      <p class="bloco revelar">
+        Não tenha medo de errar, de confiar ou de recomeçar. Proteja seu coração quando necessário, mas nunca deixe de se abrir para as coisas bonitas que a vida ainda pode lhe oferecer. Porque, como você e Henrique &amp; Juliano me ensinaram, <em class="realce">nem toda dor é constante, não é mesmo?</em>
+      </p>
+
+      <p class="bloco revelar">
+        Aprendi a amar a pessoa que você é, suas qualidades, imperfeições e tudo aquilo que faz parte de quem você é. Entre tropeços, erros e distâncias, nem sempre foi fácil e, de certa forma, ainda não é. Mas, em meio a tudo isso, não consigo deixar de reconhecer o quanto amo você e o quanto é especial para mim. Acredito que Deus colocou você na minha vida por alguma razão e espero, de coração, que você nunca deixe de fazer parte dela.
+      </p>
+
+      <p class="bloco revelar">
+        Desejo que você seja muito feliz. Que Deus cuide de você hoje e sempre!
+      </p>
+
+      <p class="assinatura revelar">
+        <span class="feliz">Feliz aniversário!</span>
+        <span class="amor">Com muito amor,</span>
+        <span class="nome">Kleferson<span class="coracao" aria-hidden="true">♥</span></span>
+      </p>
+    </section>
+
+    <!-- ================= FOTOS ================= -->
+    <section class="secao secao-fotos" id="fotos" aria-label="Nossas fotos">
+      <div class="secao-cabeca">
+        <div class="ornamento revelar" aria-hidden="true"><span>✦</span></div>
+        <h2 class="secao-titulo revelar">Nossos <em>momentos</em></h2>
+        <p class="secao-sub revelar">Arraste para o lado e lembre comigo</p>
+      </div>
+
+      <div class="carrossel revelar">
+        <div class="fotos-trilha" id="fotosTrilha" tabindex="0" role="group" aria-label="Galeria de fotos. Use as setas para navegar.">
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-1.webp" type="image/webp">
+              <img src="fotos/foto-1.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah e Kleferson sorrindo juntos, ela de blusa vinho e ele de camisa preta.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-2.webp" type="image/webp">
+              <img src="fotos/foto-2.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah usando óculos e Kleferson inclinado ao lado dela, os dois sorrindo.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-3.webp" type="image/webp">
+              <img src="fotos/foto-3.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah e Kleferson de rosto colado, sorrindo, com folhagens ao fundo.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-4.webp" type="image/webp">
+              <img src="fotos/foto-4.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah de blusa vinho abraçada a Kleferson de camisa amarela, os dois sorrindo.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-5.webp" type="image/webp">
+              <img src="fotos/foto-5.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Selfie de Déborah e Kleferson sorrindo, ela de blusa vinho e ele de camiseta preta.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+          <figure class="polaroide">
+            <picture>
+              <source srcset="fotos/foto-6.webp" type="image/webp">
+              <img src="fotos/foto-6.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah sorrindo de blazer preto, em um ambiente com luzes ao fundo.">
+            </picture>
+            <figcaption aria-hidden="true">♥</figcaption>
+          </figure>
+        </div>
+
+        <button class="carrossel-seta seta-antes" id="setaAntes" type="button" aria-label="Foto anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button class="carrossel-seta seta-depois" id="setaDepois" type="button" aria-label="Próxima foto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <div class="carrossel-pontos" id="pontosFotos" role="group" aria-label="Escolher foto"></div>
+    </section>
+
+    <!-- ================= BOLO ================= -->
+    <section class="secao secao-bolo" id="bolo" aria-label="Bolo de aniversário">
+      <div class="secao-cabeca">
+        <div class="ornamento revelar" aria-hidden="true"><span>✦</span></div>
+        <h2 class="secao-titulo revelar">Agora, o <em>parabéns</em></h2>
+        <p class="secao-sub revelar">Toque nas velas e faça um pedido</p>
+      </div>
+
+      <div class="bolo-moldura revelar">
+        <div class="bolo-palco" id="boloPalco">
+          <div class="luz-bolo" aria-hidden="true"></div>
+
+          <div class="bolo-corpo" aria-hidden="true">
+            <div class="bolo-confeitos"></div>
+            <div class="bolo-fita"></div>
+            <div class="cobertura">
+              <i class="pingo p1"></i><i class="pingo p2"></i><i class="pingo p3"></i><i class="pingo p4"></i>
+              <i class="pingo p5"></i><i class="pingo p6"></i><i class="pingo p7"></i><i class="pingo p8"></i>
+            </div>
+          </div>
+
+          <div class="roscas" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="velas" role="group" aria-label="Velas de aniversário">
+            <button class="vela" type="button" data-numero="3" aria-pressed="false" aria-label="Vela de número 3 acesa. Toque para apagar.">
+              <span class="chama" aria-hidden="true"><span class="chama-corpo"></span></span>
+              <span class="pavio" aria-hidden="true"></span>
+              <span class="fumaca" aria-hidden="true"></span>
+              <span class="numero" aria-hidden="true">3</span>
+            </button>
+            <button class="vela" type="button" data-numero="3" aria-pressed="false" aria-label="Vela de número 3 acesa. Toque para apagar.">
+              <span class="chama" aria-hidden="true"><span class="chama-corpo"></span></span>
+              <span class="pavio" aria-hidden="true"></span>
+              <span class="fumaca" aria-hidden="true"></span>
+              <span class="numero" aria-hidden="true">3</span>
+            </button>
+          </div>
+
+          <div class="prato" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <p class="status-velas" id="statusVelas" aria-live="polite">Duas velinhas acesas. Toque nas velas para apagar.</p>
+
+      <div class="parabens" id="parabens" hidden>
+        <p class="parabens-titulo">Parabéns, Déborah!</p>
+        <p class="parabens-texto">Que os seus 33 sejam de paz, saúde, alegrias e boas surpresas.</p>
+      </div>
+
+      <div class="bolo-acoes">
+        <button class="btn-secundario" id="btnSoprar" type="button">Assoprar as velas</button>
+      </div>
+    </section>
+
+    <!-- ================= CARTINHA ================= -->
+    <section class="secao secao-carta" id="carta" aria-label="Uma última surpresa">
+      <div class="secao-cabeca">
+        <div class="ornamento revelar" aria-hidden="true"><span>✦</span></div>
+        <h2 class="secao-titulo revelar">Uma última <em>surpresa</em></h2>
+        <p class="secao-sub revelar">Tem uma cartinha guardada pra você</p>
+      </div>
+
+      <div class="envelope-cena revelar" id="envelopeCena">
+        <div class="envelope" aria-hidden="true">
+          <div class="env-costas"></div>
+          <div class="env-carta-espia"></div>
+          <div class="env-frente"></div>
+          <div class="env-aba"><span class="env-selo">D</span></div>
+        </div>
+
+        <button class="btn-secundario btn-envelope" id="btnEnvelope" type="button" aria-expanded="false" aria-controls="cartaPapel">Abrir a cartinha</button>
+
+        <article class="carta-papel" id="cartaPapel" tabindex="-1" hidden>
+          <p class="carta-kicker">Pra você, Déborah.</p>
+          <p class="carta-texto">Nunca perca a esperança em si mesma e no mundo. Que Deus cuide de você hoje e sempre — e que nunca te falte paz, força e direção.</p>
+          <p class="carta-assinatura">Com muito amor,<br><strong>Kleferson</strong><span class="coracao" aria-hidden="true"> 💛</span></p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="rodape">
+      <div class="ornamento" aria-hidden="true"><span>♥</span></div>
+      <p class="rodape-frase">Feito com carinho pra você, <em>Déborah</em>.</p>
+      <p class="rodape-data">29 de dezembro · 33 anos</p>
+    </footer>
+  </main>
+
+  <div class="confetes" id="confetes" aria-hidden="true"></div>
+  <audio id="trilha" src="musica.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
