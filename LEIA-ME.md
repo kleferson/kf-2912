@@ -11,7 +11,7 @@ aniversario/
 ├── script.js       lógica (abertura, música, fotos, velas, cartinha)
 ├── fotos/          foto-1..5 em .webp (preferido) e .jpg (alternativa)
 ├── fontes/         Cormorant Garamond e Lora (woff2, embutidas localmente)
-├── musica.mp3      "Primavera" — Jorge & Mateus (128 kbps, loop)
+├── musica.mp3      "Primavera" — Jorge & Mateus (128 kbps, loop; começa 12,4 s depois do início original)
 ├── robots.txt      pede para buscadores não indexarem
 └── .nojekyll       desliga o processamento Jekyll no GitHub Pages
 ```
