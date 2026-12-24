@@ -9,7 +9,7 @@ aniversario/
 ├── index.html      estrutura e textos
 ├── estilo.css      visual (cores, fontes, bolo, envelope, animações)
 ├── script.js       lógica (abertura, música, fotos, velas, cartinha)
-├── fotos/          foto-1..6 em .webp (preferido) e .jpg (alternativa)
+├── fotos/          foto-1..5 em .webp (preferido) e .jpg (alternativa)
 ├── fontes/         Cormorant Garamond e Lora (woff2, embutidas localmente)
 ├── musica.mp3      "Primavera" — Jorge & Mateus (128 kbps, loop)
 ├── robots.txt      pede para buscadores não indexarem
@@ -21,6 +21,7 @@ aniversario/
 - **Mensagem:** abra `index.html` e procure o bloco `<!-- MENSAGEM -->`. Cada parágrafo é um `<p class="bloco">`.
 - **Cartinha do envelope:** procure `<!-- CARTINHA -->`, no `<article class="carta-papel">`.
 - **Fotos:** substitua os arquivos em `fotos/` mantendo os mesmos nomes (ou ajuste os `src`/`srcset` no HTML). Gere `.webp` e `.jpg` em 1200×1600.
+- **Mural de fundo:** as mesmas fotos aparecem fixadas no quadro ao fundo (bloco `<!-- Mural de fotos ao fundo -->` no `index.html`). Ao trocar ou tirar uma foto, ajuste também os `<figure class="mural-foto">` de lá. As posições e inclinações ficam em `.mf-1` a `.mf-5` no `estilo.css`.
 - **Música:** substitua `musica.mp3` por outra gravação (o `<audio>` está no fim do `index.html`).
 - **Cores e fontes:** variáveis no início de `estilo.css`.
 

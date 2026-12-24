@@ -12,9 +12,8 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b1f'/%3E%3Cpath d='M32 50s-16-9.7-16-21a9 9 0 0 1 16-5.6A9 9 0 0 1 48 29c0 11.3-16 21-16 21z' fill='%23e6bd77'/%3E%3C/svg%3E">
   <noscript>
     <style>
-      body.travado { overflow: auto; height: auto; }
+      body.travado { overflow: visible !important; height: auto !important; }
       .abertura, .trilha, .musica { display: none !important; }
-      .js .revelar { opacity: 1 !important; transform: none !important; }
     </style>
   </noscript>
   <link rel="stylesheet" href="estilo.css">
@@ -23,6 +22,34 @@
   <a class="pular" href="#mensagem">Ir para a mensagem</a>
 
   <canvas id="ceu" aria-hidden="true"></canvas>
+
+  <!-- Mural de fotos ao fundo (decorativo; as mesmas fotos do carrossel) -->
+  <div class="mural" id="mural" aria-hidden="true">
+    <div class="mural-quadro">
+      <figure class="mural-foto mf-1">
+        <img src="fotos/foto-1.webp" width="1200" height="1600" alt="" decoding="async">
+        <span class="mural-pino"></span>
+      </figure>
+      <figure class="mural-foto mf-2">
+        <img src="fotos/foto-2.webp" width="1200" height="1600" alt="" decoding="async">
+        <span class="mural-pino"></span>
+      </figure>
+      <figure class="mural-foto mf-3">
+        <img src="fotos/foto-3.webp" width="1200" height="1600" alt="" decoding="async">
+        <span class="mural-pino"></span>
+      </figure>
+      <figure class="mural-foto mf-4">
+        <img src="fotos/foto-4.webp" width="1200" height="1600" alt="" decoding="async">
+        <span class="mural-pino"></span>
+      </figure>
+      <figure class="mural-foto mf-5">
+        <img src="fotos/foto-5.webp" width="1200" height="1600" alt="" decoding="async">
+        <span class="mural-pino"></span>
+      </figure>
+    </div>
+    <div class="mural-veu"></div>
+  </div>
+
   <div class="trilha" id="barraProgresso" aria-hidden="true"><span class="trilha-luz"></span></div>
 
   <button class="musica" id="btnMusica" type="button" aria-pressed="false" aria-label="Tocar música">
@@ -118,13 +145,6 @@
             <picture>
               <source srcset="fotos/foto-5.webp" type="image/webp">
               <img src="fotos/foto-5.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Selfie de Déborah e Kleferson sorrindo, ela de blusa vinho e ele de camiseta preta.">
-            </picture>
-            <figcaption aria-hidden="true">♥</figcaption>
-          </figure>
-          <figure class="polaroide">
-            <picture>
-              <source srcset="fotos/foto-6.webp" type="image/webp">
-              <img src="fotos/foto-6.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Déborah sorrindo de blazer preto, em um ambiente com luzes ao fundo.">
             </picture>
             <figcaption aria-hidden="true">♥</figcaption>
           </figure>
